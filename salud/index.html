@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1e8">
+<meta name="description" content="WuN Salud: marca, página web y sistema para clínicas y laboratorios. Míralo funcionando en una clínica de ejemplo.">
+<meta property="og:title" content="WuN Salud: así se vería tu clínica">
+<meta property="og:description" content="Citas por WhatsApp, turnos, laboratorio, resultados protegidos y seguimiento. Todo explicado.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<title>WuN Salud</title>
+<style>
+@font-face{font-family:Archivo;src:url(../empresa/fonts/archivo.woff2) format("woff2");font-stretch:62% 125%;font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(../empresa/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--azul:#12355b;--noche:#0c2542;--arre:#ff8c61;--rosa:#ffd9c7;--alba:#fff1e8;--cielo:#eaf3fa;--verde:#16a34a;--tinta:#0f1f33;--x:clamp(18px,4.5vw,72px)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;font:400 19px/1.55 Inter,sans-serif;color:var(--tinta);background:var(--alba);overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0;border:0}ul,ol{list-style:none}img,svg{display:block;max-width:100%}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:Archivo;font-weight:800;font-stretch:108%;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+:focus-visible{outline:3px solid var(--arre);outline-offset:3px}a{color:inherit}
+header{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px var(--x);background:#fff1e8ee;backdrop-filter:blur(10px)}
+.wun{font:900 28px Archivo;font-stretch:120%;text-decoration:none;letter-spacing:-.03em}.wun i{color:var(--verde);font-style:normal}
+header nav{display:flex;gap:clamp(14px,2vw,28px);align-items:center}header nav a:not(.bt){text-decoration:none;font-weight:600}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--azul);color:#fff;font-weight:700;text-decoration:none;transition:.2s}.bt:hover{background:var(--verde);transform:translateY(-2px)}
+@media(max-width:700px){header nav a:not(.bt){display:none!important}}
+section{padding:clamp(60px,8vw,128px) var(--x)}h2{font-size:clamp(36px,5vw,78px);max-width:15em}.in{font-size:clamp(20px,1.6vw,25px);max-width:36em;margin-top:18px}
+
+/* inicio: amanecer */
+.sol{position:relative;min-height:calc(100svh - 70px);display:grid;align-content:end;overflow:hidden;padding-bottom:clamp(40px,5vw,80px);background:linear-gradient(#fff1e8,#ffd9c7 60%,#ffb594)}
+.sol .arcos{position:absolute;left:50%;bottom:-34vmax;width:110vmax;transform:translateX(-50%);color:#fff}.sol .arcos circle{fill:none;stroke:currentColor;stroke-width:.35;animation:late 6s ease-in-out infinite;transform-origin:50% 50%}.sol .arcos circle:nth-child(2){animation-delay:-1s}.sol .arcos circle:nth-child(3){animation-delay:-2s}.sol .arcos circle:nth-child(4){animation-delay:-3s}.sol .arcos circle:first-child{fill:var(--arre);stroke:none}@keyframes late{50%{transform:scale(1.035)}}
+.sol>*:not(.arcos){position:relative}.sol h1{font-size:clamp(50px,9.4vw,158px);letter-spacing:-.045em;line-height:.93;max-width:9em}.sol p{font-size:clamp(20px,1.9vw,28px);max-width:30em;margin:22px 0 28px}.fila{display:flex;gap:14px;flex-wrap:wrap}.bt.c{background:#fff;color:var(--azul)}.bt.c:hover{background:var(--azul);color:#fff}
+
+/* marca */
+.marca{background:#fff;display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.marca .t{grid-column:1/-1;margin-bottom:18px}.marca figure{border-radius:26px;overflow:hidden;min-height:340px;position:relative;display:grid;place-items:center}.marca figcaption{position:absolute;left:20px;bottom:16px;font-weight:600;background:#fffd;color:var(--tinta);padding:4px 14px;border-radius:99px;font-size:17px}
+.lg{display:flex;align-items:center;gap:.35em;font:800 1em/1 Archivo;font-stretch:104%;letter-spacing:-.03em}.lg svg{width:1.7em;flex:none}.lg small{display:block;font:500 .42em/1.2 Inter;letter-spacing:0;margin-bottom:.15em}
+.logo{aspect-ratio:1;height:auto;fill:none;stroke:currentColor;stroke-width:8;stroke-linecap:round}#lg .s{stroke:var(--arre)}
+.m1{grid-column:span 7;background:var(--azul);color:#fff;font-size:clamp(34px,5vw,80px)}.m1.ve .logo{stroke-dasharray:1;animation:tr 1.6s ease-out both}@keyframes tr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.m2{grid-column:span 5;background:url(../estudio/fotos/hd/clinica-1.jpg) center/cover}.m2 .let{background:#fffffff2;color:var(--azul);padding:18px 30px;border-radius:14px;font-size:clamp(24px,2.6vw,42px);box-shadow:0 20px 50px #0004;margin-bottom:60px}
+.m3{grid-column:span 4;background:var(--rosa)}.carn{width:200px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px #12355b55;transform-origin:50% -70px;animation:pen 6s ease-in-out infinite;text-align:center;position:relative;margin-bottom:20px}.carn::before{content:'';display:block;width:54px;height:10px;border-radius:9px;background:var(--rosa);margin:12px auto}.carn .lg{justify-content:center;font-size:20px;color:var(--azul)}.carn img{width:108px;height:108px;object-fit:cover;object-position:50% 12%;border-radius:50%;margin:14px auto 10px}.carn b{display:block;font-size:20px}.carn span{display:block;padding-bottom:18px;font-size:17px}@keyframes pen{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.m4{grid-column:span 4;background:linear-gradient(160deg,var(--arre),var(--azul))}.app{width:150px;height:150px;border-radius:36px;background:var(--azul);color:#fff;display:grid;place-items:center;box-shadow:0 24px 50px #0006;margin-bottom:30px}.app svg{width:60%}
+.m5{grid-column:span 4;background:var(--cielo)}.tubo{width:74px;height:240px;border:4px solid #b9cfe0;border-top:0;border-radius:0 0 40px 40px;background:linear-gradient(#fff0 38%,#b3262622 38%,#a31f2bcc 40%);position:relative;margin:-10px 0 20px}.tubo::before{content:'';position:absolute;top:-34px;left:-9px;right:-9px;height:40px;border-radius:10px;background:#7a3fa0}.tubo span{position:absolute;inset:62px 2px auto;background:#fff;padding:8px 4px;font-size:13px;line-height:1.15;text-align:center;font-weight:700}.bar{display:block;height:44px;background:repeating-linear-gradient(90deg,#111 0 2px,#0000 2px 4px,#111 4px 7px,#0000 7px 9px)}
+@media(max-width:900px){.marca figure{grid-column:1/-1;min-height:300px}}
+
+/* página con cita */
+.web{background:var(--cielo)}.nav-v{border-radius:24px;overflow:hidden;box-shadow:0 40px 90px #12355b33;background:#fff;max-width:1280px;margin:36px auto 0}.url{background:#dfe7ee;padding:12px 24px;font-size:17px}
+.cl-n{display:flex;justify-content:space-between;align-items:center;padding:18px 32px;color:var(--azul)}.cl-n .lg{font-size:26px}.cl-n em{font-style:normal;font-weight:600;font-size:17px}@media(max-width:700px){.cl-n em{display:none}}
+.cl-h{display:grid;grid-template-columns:1.1fr .9fr;min-height:560px;background:linear-gradient(90deg,#12355be8 30%,#12355b33),url(../estudio/fotos/hd/clinica-2.jpg) 60% 20%/cover;color:#fff;padding:clamp(22px,3.4vw,48px);gap:36px;align-items:center}.cl-h h3{font-size:clamp(40px,4.8vw,72px)}.cl-h>div>p{font-size:21px;margin-top:16px;max-width:24em}
+.cita{background:#fff;color:var(--tinta);border-radius:24px;padding:28px;display:grid;gap:18px}.cita h4{font:800 26px/1.1 Archivo}.cita legend{font-weight:700;margin-bottom:8px}.cita .op{display:flex;flex-wrap:wrap;gap:8px}.cita .op button{padding:10px 16px;border-radius:12px;background:var(--cielo);min-height:48px;font-weight:600}.cita .op [aria-pressed=true]{background:var(--azul);color:#fff}.cita .ok{background:var(--arre);color:#2b0f02;min-height:60px;border-radius:16px;font-weight:800;font-size:20px}.cita .ok:hover{background:#ffa280}.cita .lista{background:#e8f6ec;border-radius:16px;padding:18px}.cita .lista b{display:block;font-size:21px}
+@media(max-width:900px){.cl-h{grid-template-columns:1fr}.nav-v{margin-inline:calc(var(--x)*-.6)}}
+
+/* el día */
+.dia{padding:0;position:relative;transition:background 1s;background:var(--bg,#ffe3d4)}.dia>.t{padding:clamp(60px,8vw,120px) var(--x) 0}.dia-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,90px);padding:0 var(--x)}.dia li{min-height:82vh;display:flex;flex-direction:column;justify-content:center}.dia li h3{font-size:clamp(32px,3.8vw,60px);margin-bottom:22px}.dia dl{display:grid;gap:14px;max-width:33em}.dia dt{font-weight:800;color:var(--azul)}.dia dd{font-size:20px}
+.panta{position:sticky;top:84px;height:calc(100vh - 100px);display:grid;place-content:center;justify-items:center;gap:18px}.hora{font:900 clamp(60px,8vw,128px)/1 Archivo;font-stretch:110%;letter-spacing:-.05em;color:var(--azul);font-variant-numeric:tabular-nums}
+.cel{width:min(340px,80vw);height:min(560px,62vh);border:9px solid #0c1826;border-radius:42px;background:#fff;overflow:hidden;position:relative;box-shadow:0 40px 80px #12355b44}.scr{position:absolute;inset:0;padding:26px 20px;opacity:0;transform:translateY(26px);transition:.5s;display:flex;flex-direction:column;gap:12px;font-size:18px;line-height:1.35}.scr.ve{opacity:1;transform:none}.scr .lg{font-size:21px;color:var(--azul);padding-bottom:12px;border-bottom:2px solid var(--cielo)}.b{padding:12px 16px;border-radius:18px;max-width:90%;background:#f0f0ec}.b.y{background:#d9f5cd;align-self:flex-end}.gr{font:900 84px/1 Archivo;color:var(--azul);text-align:center}.tar{background:var(--cielo);border-radius:16px;padding:14px 16px}.tar b{display:block}.pr{height:12px;border-radius:9px;background:var(--cielo);overflow:hidden}.pr i{display:block;height:100%;background:var(--arre);width:75%;border-radius:9px}.btn{background:var(--azul);color:#fff;border-radius:14px;padding:14px;text-align:center;font-weight:700}
+@media(max-width:900px){.dia-g{grid-template-columns:1fr}.panta{top:62px;height:46vh;order:-1;z-index:2;background:var(--bg,#ffe3d4);margin-inline:calc(var(--x)*-1);transition:background 1s}.panta .cel{height:32vh;width:320px;border-radius:26px;border-width:6px}.scr{padding:14px;gap:8px;font-size:16px}.scr .lg{display:none}.gr{font-size:52px}.hora{font-size:38px}.panta{gap:6px}.dia li{min-height:72vh;justify-content:flex-start;padding-top:50vh;margin-top:-36vh}.dia li:first-child{margin-top:-46vh}}
+
+/* roles */
+.rol{background:#fff}.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0 24px}.tabs button{padding:12px 24px;border-radius:99px;background:var(--cielo);font-weight:700;min-height:52px}.tabs [aria-selected=true]{background:var(--azul);color:#fff}
+.rp{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,64px);align-items:center}.rp[hidden]{display:none}.rp h3{font-size:clamp(30px,3vw,48px)}.rp p{margin-top:14px;font-size:21px}.rp ul{margin-top:18px;display:grid;gap:10px}.rp li{padding-left:34px;position:relative}.rp li::before{content:'';position:absolute;left:0;top:.28em;width:20px;height:20px;border-radius:50%;background:var(--arre)}
+.pc{background:var(--cielo);border-radius:24px;padding:24px;display:grid;gap:12px;font-size:18px;box-shadow:0 24px 60px #12355b22;animation:ent .5s}@keyframes ent{from{opacity:0;transform:translateY(20px)}}.pc .h{display:flex;justify-content:space-between;align-items:center;color:var(--azul);gap:12px}.pc .h .lg{font-size:20px}.pc .r{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:#fff;border-radius:14px;padding:14px 18px}.pc .r em{font-style:normal;padding:4px 14px;border-radius:99px;background:#dff3e5;font-weight:600;font-size:16px}.pc .r em.n{background:var(--rosa)}.pc .ks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.pc .ks div{background:#fff;border-radius:14px;padding:16px;line-height:1.2}.pc .ks b{display:block;font:900 clamp(28px,3vw,46px)/1.1 Archivo;color:var(--azul)}
+@media(max-width:900px){.rp{grid-template-columns:1fr}}@media(max-width:520px){.pc{padding:16px}.pc .r{grid-template-columns:1fr auto}.pc .r>:first-child{display:none}.pc .ks div{padding:12px;font-size:16px}}
+
+/* módulos */
+.mod{background:var(--azul);color:#fff}.mod details{border-top:2px solid #ffffff33}.mod summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:24px 0;cursor:pointer;list-style:none;font:800 clamp(26px,3vw,46px)/1.1 Archivo;font-stretch:106%;letter-spacing:-.02em}.mod summary::-webkit-details-marker{display:none}.mod summary::after{content:'+';font-size:1.2em;color:var(--arre);transition:transform .3s}.mod [open] summary::after{transform:rotate(45deg)}.mod .mg{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 56px;padding:0 0 36px}.mod .mg b{display:block;font-size:22px;color:var(--rosa)}@media(max-width:760px){.mod .mg{grid-template-columns:1fr}}
+
+/* cumplir */
+.ley{background:var(--alba)}.ley .tb{margin-top:34px;display:grid}.ley .tb>div{display:grid;grid-template-columns:.9fr 1fr 1.2fr;gap:14px 40px;padding:26px 0;border-top:2px solid #12355b2e}.ley .tb b{font:800 24px/1.15 Archivo}.ley .tb .cab{font-weight:700;color:var(--azul)}.ley .no{margin-top:30px;background:var(--azul);color:#fff;border-radius:24px;padding:clamp(24px,3vw,44px);font-size:21px}.ley .no h3{font-size:clamp(28px,3vw,44px);margin-bottom:12px}@media(max-width:820px){.ley .tb>div{grid-template-columns:1fr}.ley .tb .cab{display:none}.ley .tb>div p::before{content:attr(data-t);display:block;font-weight:700;color:var(--azul)}}
+
+.fin{background:var(--arre);color:#2b0f02}.fin h2{font-size:clamp(48px,8vw,130px)}.fin .bt{margin-top:30px;min-height:68px;font-size:22px;padding:0 40px;background:var(--noche);color:#fff}
+footer{background:var(--noche);color:#fff;padding:44px var(--x);display:grid;gap:8px}footer small{font-size:16px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lg" viewBox="0 0 100 100"><path d="M8 72a42 42 0 0 1 84 0" pathLength="1"/><path class="s" d="M27 72a23 23 0 0 1 46 0" pathLength="1"/><path d="M4 89H96" pathLength="1"/></symbol></svg>
+<header><a class="wun" href="../">WuN<i>.</i></a><nav><a href="../">Inicio</a><a href="../estudio/">Estudio</a><a class="bt" href="https://wa.me/573178045295?text=Hola%20WuN%2C%20quiero%20ver%20WuN%20Salud%20para%20mi%20cl%C3%ADnica">Escríbenos</a></nav></header>
+<main>
+<section class="sol">
+  <svg class="arcos" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="25"/><circle cx="50" cy="50" r="33"/><circle cx="50" cy="50" r="42"/></svg>
+  <h1>Una clínica sin filas.</h1>
+  <p>Inventamos la Clínica Arrebol para mostrarte todo funcionando: su marca, su página y el sistema que la maneja.</p>
+  <div class="fila"><a class="bt" href="#dia">Ver un día en la clínica</a><a class="bt c" href="#cumple">Ver cómo cumple la ley</a></div>
+</section>
+
+<section class="marca">
+  <div class="t"><h2>Primero, una cara que dé confianza</h2><p class="in">Arrebol es el color del cielo al amanecer, la hora en que llegan los pacientes en ayunas. De ahí salen el sol del logo y sus colores.</p></div>
+  <figure class="m1"><span class="lg"><svg class="logo"><use href="#lg"/></svg><span><small>Clínica</small>Arrebol</span></span><figcaption>Logo</figcaption></figure>
+  <figure class="m2"><span class="lg let"><svg class="logo"><use href="#lg"/></svg><span><small>Clínica</small>Arrebol</span></span><figcaption>Señales dentro de la clínica</figcaption></figure>
+  <figure class="m3"><div class="carn"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Arrebol</span><img src="../estudio/fotos/hd/imagen-3.jpg" alt=""><b>Laura M.</b><span>Bacterióloga</span></div><figcaption>Carné del equipo</figcaption></figure>
+  <figure class="m4"><div class="app"><svg class="logo"><use href="#lg"/></svg></div><figcaption>App en el celular</figcaption></figure>
+  <figure class="m5"><div class="tubo"><span>ARREBOL<i class="bar"></i>M-0417</span></div><figcaption>Etiqueta de cada muestra</figcaption></figure>
+</section>
+
+<section class="web">
+  <h2>Su página recibe pacientes</h2><p class="in">Pruébala. Escoge un examen y un horario. El sistema te dice cómo prepararte.</p>
+  <div class="nav-v"><div class="url">clinicaarrebol.com (ejemplo)</div>
+    <div class="cl-n"><span class="lg"><svg class="logo"><use href="#lg"/></svg><span><small>Clínica</small>Arrebol</span></span><em>Servicios</em><em>Preparación</em><em>Mis resultados</em></div>
+    <div class="cl-h"><div><h3>Tu examen, sin madrugar a hacer fila.</h3><p>Agenda desde tu celular y recibe el resultado cuando esté listo.</p></div>
+      <form class="cita" id="cita" onsubmit="return false"><h4>Agendar mi examen</h4>
+        <fieldset><legend>¿Qué necesitas?</legend><div class="op" data-k="ex"><button type="button" aria-pressed="true">Sangre</button><button type="button" aria-pressed="false">Ecografía</button><button type="button" aria-pressed="false">Rayos X</button></div></fieldset>
+        <fieldset><legend>¿Qué día?</legend><div class="op" data-k="di"><button type="button" aria-pressed="true">Mañana</button><button type="button" aria-pressed="false">Viernes</button><button type="button" aria-pressed="false">Sábado</button></div></fieldset>
+        <fieldset><legend>¿A qué hora?</legend><div class="op" data-k="ho"><button type="button" aria-pressed="true">6:30</button><button type="button" aria-pressed="false">7:00</button><button type="button" aria-pressed="false">8:30</button></div></fieldset>
+        <button class="ok" type="button">Agendar</button><div class="lista" role="status" hidden></div></form>
+    </div></div>
+</section>
+
+<section class="dia" id="dia">
+  <div class="t"><h2>Un día con el sistema funcionando</h2><p class="in">Sigue a Rosa, una paciente inventada. En cada momento te contamos qué pasa, qué hace el sistema y para qué sirve.</p></div>
+  <div class="dia-g"><ol id="pasos">
+    <li data-h="5:40" data-bg="#ffe3d4"><h3>Rosa pide su cita</h3><dl><div><dt>Qué pasa</dt><dd>Escribe por WhatsApp antes de que abra la clínica.</dd></div><div><dt>Qué hace el sistema</dt><dd>Le muestra horas libres, agenda y le explica el ayuno con palabras sencillas.</dd></div><div><dt>Para qué sirve</dt><dd>No se pierden llamadas. La misma agenda sirve para teléfono, web y recepción, así dos personas no quedan a la misma hora.</dd></div></dl></li>
+    <li data-h="6:25" data-bg="#ffeedd"><h3>Llega y no hace fila</h3><dl><div><dt>Qué pasa</dt><dd>La recepcionista lee el código de su orden con un lector.</dd></div><div><dt>Qué hace el sistema</dt><dd>Trae sus datos, le da turno y lo muestra en la pantalla de la sala.</dd></div><div><dt>Para qué sirve</dt><dd>Nadie vuelve a escribir la cédula. Menos espera y menos errores.</dd></div></dl></li>
+    <li data-h="6:40" data-bg="#fbf6e6"><h3>Le toman la muestra</h3><dl><div><dt>Qué pasa</dt><dd>La enfermera imprime una etiqueta por cada tubo.</dd></div><div><dt>Qué hace el sistema</dt><dd>Pone un código único y registra quién la tomó y a qué hora.</dd></div><div><dt>Para qué sirve</dt><dd>La muestra no se confunde con la de otra persona.</dd></div></dl></li>
+    <li data-h="9:15" data-bg="#eaf5fa"><h3>El laboratorio trabaja</h3><dl><div><dt>Qué pasa</dt><dd>La bacterióloga revisa los valores.</dd></div><div><dt>Qué hace el sistema</dt><dd>Señala lo que está fuera de rango y lo urgente. No decide.</dd></div><div><dt>Para qué sirve</dt><dd>Lo importante se ve primero. Solo la bacterióloga aprueba y entrega.</dd></div></dl></li>
+    <li data-h="11:30" data-bg="#dff0fb"><h3>Rosa recibe su resultado</h3><dl><div><dt>Qué pasa</dt><dd>Le llega un mensaje: ya está listo.</dd></div><div><dt>Qué hace el sistema</dt><dd>Entrega el PDF solo después de comprobar su identidad. Guarda quién lo abrió.</dd></div><div><dt>Para qué sirve</dt><dd>No vuelve a la clínica por un papel, y nadie más lo ve.</dd></div></dl></li>
+    <li data-h="5:00" data-bg="#ffe0cc"><h3>La gerencia cierra el día</h3><dl><div><dt>Qué pasa</dt><dd>La directora abre su tablero en el celular.</dd></div><div><dt>Qué hace el sistema</dt><dd>Muestra pacientes, esperas, exámenes pendientes y plata que entró.</dd></div><div><dt>Para qué sirve</dt><dd>Decide con datos del día, no del mes pasado.</dd></div></dl></li>
+  </ol>
+  <div class="panta" aria-hidden="true"><div class="hora" id="hora">5:40</div><div class="cel">
+    <div class="scr ve"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Arrebol</span><p class="b y">Necesito un examen de sangre</p><p class="b">Claro, Rosa. Hoy hay a las 6:30 o 7:00</p><p class="b y">6:30</p><p class="b">Agendado. Ven sin desayunar y trae tu orden.</p></div>
+    <div class="scr"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Sala de espera</span><div class="gr">A12</div><p style="text-align:center">Rosa, pasa al cubículo 2</p><div class="tar"><b>Siguen</b>A13, A14, A15</div></div>
+    <div class="scr"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Muestra</span><div class="tar"><b>M-0417</b><span class="bar"></span></div><div class="tar"><b>Hemograma</b>Tubo tapa morada</div><div class="btn">Muestra tomada</div></div>
+    <div class="scr"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Por revisar</span><div class="tar" style="background:#ffd9c7"><b>M-0417</b>Hemoglobina fuera de rango</div><div class="tar"><b>M-0418</b>Dentro de rango</div><div class="tar"><b>M-0419</b>Dentro de rango</div><div class="btn">Revisar y aprobar</div></div>
+    <div class="scr"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Tu resultado</span><p class="b">Rosa, tu resultado está listo.</p><div class="tar"><b>Confirma que eres tú</b>Cédula y código</div><div class="btn">Abrir PDF</div><p>Consúltalo con tu médico.</p></div>
+    <div class="scr"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Hoy</span><div class="gr">128</div><p style="text-align:center">pacientes atendidos</p><div class="tar"><b>9 minutos</b>espera promedio</div><div class="pr"><i></i></div><p>96 de 128 resultados entregados</p></div>
+  </div></div></div>
+</section>
+
+<section class="rol">
+  <h2>Cada persona ve lo suyo</h2><p class="in">Cada quien entra con su usuario. Nadie ve más de lo que necesita para trabajar.</p>
+  <div class="tabs" role="tablist"><button role="tab" aria-selected="true">Paciente</button><button role="tab" aria-selected="false">Recepción</button><button role="tab" aria-selected="false">Laboratorio</button><button role="tab" aria-selected="false">Médico</button><button role="tab" aria-selected="false">Gerencia</button></div>
+  <div class="rp"><div><h3>El paciente</h3><p>Todo desde su celular, sin instalar nada.</p><ul><li>Agenda o cambia su cita</li><li>Sabe cómo prepararse</li><li>Ve en qué va su examen</li><li>Descarga sus resultados</li></ul></div><div class="pc"><div class="h"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Mis exámenes</span></div><div class="r"><span>10 dic</span><span>Hemograma</span><em>Listo</em></div><div class="r"><span>10 dic</span><span>Perfil lipídico</span><em class="n">En laboratorio</em></div><div class="r"><span>18 dic</span><span>Ecografía</span><em class="n">Agendada</em></div></div></div>
+  <div class="rp" hidden><div><h3>Recepción</h3><p>Lee un código y el paciente queda registrado.</p><ul><li>Agenda del día en una pantalla</li><li>Turnos en la sala</li><li>Etiquetas de muestras</li><li>Pagos y cierre de caja</li></ul></div><div class="pc"><div class="h"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Llegadas</span><b>6:25</b></div><div class="r"><span>A12</span><span>Rosa P.</span><em>Pasa ya</em></div><div class="r"><span>A13</span><span>Luis G.</span><em class="n">Espera 4 min</em></div><div class="r"><span>A14</span><span>Marta R.</span><em class="n">Falta la orden</em></div></div></div>
+  <div class="rp" hidden><div><h3>Laboratorio</h3><p>Lo urgente arriba. La decisión siempre es de una persona.</p><ul><li>Lista de trabajo por prioridad</li><li>Alertas de valores críticos</li><li>Aprobación de la bacterióloga</li><li>Historial de cada cambio</li></ul></div><div class="pc"><div class="h"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Por aprobar</span></div><div class="r"><span>M-0417</span><span>Hemoglobina</span><em class="n">Fuera de rango</em></div><div class="r"><span>M-0418</span><span>Glucosa</span><em>En rango</em></div><div class="r"><span>M-0419</span><span>Colesterol</span><em>En rango</em></div></div></div>
+  <div class="rp" hidden><div><h3>Médico</h3><p>La historia de su paciente, ordenada.</p><ul><li>Resultados anteriores para comparar</li><li>Órdenes desde el consultorio</li><li>Aviso cuando llega un resultado</li><li>Solo ve a sus pacientes</li></ul></div><div class="pc"><div class="h"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Rosa P.</span><b>54 años</b></div><div class="ks"><div><b>11,2</b>Hoy</div><div><b>12,0</b>Junio</div><div><b>12,6</b>Enero</div></div><div class="r"><span>Hoy</span><span>Hemoglobina</span><em class="n">Revisar</em></div></div></div>
+  <div class="rp" hidden><div><h3>Gerencia</h3><p>La clínica completa en el celular.</p><ul><li>Pacientes y tiempos de espera</li><li>Ingresos por servicio</li><li>Citas perdidas y por qué</li><li>Quién entró a qué información</li></ul></div><div class="pc"><div class="h"><span class="lg"><svg class="logo"><use href="#lg"/></svg>Hoy</span></div><div class="ks"><div><b>128</b>pacientes</div><div><b>9 min</b>de espera</div><div><b>4</b>no llegaron</div></div><div class="r"><span>Lab.</span><span>Exámenes por entregar</span><em class="n">32</em></div></div></div>
+</section>
+
+<section class="mod"><h2>Todo lo que trae</h2><p class="in">Toca cada grupo para ver qué hace. Se instala por partes, empezando por lo que más le duele a tu clínica.</p><div style="margin-top:36px">
+  <details open><summary>Antes de la cita</summary><div class="mg"><p><b>Agenda única</b>Teléfono, WhatsApp, página y recepción escriben en el mismo calendario.</p><p><b>Asistente que contesta</b>Responde, agenda y pasa a una persona si no sabe.</p><p><b>Preparación</b>Cada examen con sus instrucciones, aprobadas por la clínica.</p><p><b>Recordatorios</b>Confirma el día anterior y ofrece el espacio si alguien cancela.</p></div></details>
+  <details><summary>En la clínica</summary><div class="mg"><p><b>Recepción con lector</b>Se lee la orden y aparecen los datos del paciente.</p><p><b>Turnos en pantalla</b>La sala sabe quién sigue.</p><p><b>Muestras con código</b>Cada tubo se puede seguir de principio a fin.</p><p><b>Caja</b>Pagos, copagos y cierre del día.</p></div></details>
+  <details><summary>Laboratorio e imágenes</summary><div class="mg"><p><b>Lista de trabajo</b>Qué falta, qué es urgente y quién lo tiene.</p><p><b>Aprobación profesional</b>Ningún resultado sale sin la firma de quien responde.</p><p><b>Conexión con equipos</b>Se estudia equipo por equipo, con el manual del fabricante.</p><p><b>Calidad</b>Registro de controles y de cada corrección.</p></div></details>
+  <details><summary>Después del examen</summary><div class="mg"><p><b>Resultados protegidos</b>PDF con verificación de identidad.</p><p><b>Seguimiento</b>El paciente ve en qué va, como un pedido.</p><p><b>Historial</b>Compara con exámenes anteriores.</p><p><b>Encuesta</b>Pregunta cómo lo atendieron.</p></div></details>
+  <details><summary>Administración</summary><div class="mg"><p><b>Tablero de gerencia</b>Pacientes, ingresos y esperas del día.</p><p><b>Reportes de salud</b>Preparación de los RIPS para la factura electrónica, con revisión de tu equipo.</p><p><b>Permisos</b>Cada cargo ve lo suyo.</p><p><b>Respaldo</b>Copias automáticas y prueba de recuperación.</p></div></details>
+</div></section>
+
+<section class="ley" id="cumple"><h2>Cómo cumple</h2><p class="in">Esto es lo que pide la norma y cómo lo trabaja el sistema. Antes de abrir al público lo revisan tu abogado y tu área de calidad.</p>
+  <div class="tb"><div class="cab"><span>Norma</span><span>Qué pide</span><span>Qué hace el sistema</span></div>
+    <div><b>Ley 1581 de 2012</b><p data-t="Qué pide">Cuidar los datos personales. Los de salud son sensibles.</p><p data-t="Qué hace">Pide autorización, limita quién entra y guarda cada acceso.</p></div>
+    <div><b>Resolución 1995 de 1999</b><p data-t="Qué pide">La historia clínica es reservada, completa y se conserva.</p><p data-t="Qué hace">Nada se borra: cada cambio queda con nombre, fecha y hora.</p></div>
+    <div><b>Ley 2015 de 2020</b><p data-t="Qué pide">Historia clínica electrónica que se pueda compartir entre instituciones.</p><p data-t="Qué hace">Guarda los datos ordenados para conectarse cuando la clínica lo active.</p></div>
+    <div><b>Resolución 948 de 2026</b><p data-t="Qué pide">Enviar los RIPS, el reporte de cada atención, con la factura electrónica.</p><p data-t="Qué hace">Organiza los datos y avisa qué falta antes de enviar.</p></div>
+    <div><b>Resolución 3100 de 2019</b><p data-t="Qué pide">Condiciones para habilitar servicios de salud.</p><p data-t="Qué hace">Entrega registros y soportes que ayudan en la visita. La habilitación la tramita la clínica.</p></div></div>
+  <div class="no"><h3>Lo que el sistema no hace</h3><p>No diagnostica, no receta y no entrega resultados solo. La inteligencia artificial ordena y avisa. Las decisiones de salud las toma un profesional.</p></div>
+</section>
+
+<section class="fin"><h2>¿Y si fuera tu clínica?</h2><p class="in">Te mostramos esta misma demostración con tu nombre y tus servicios. Con datos inventados, sin tocar los tuyos.</p><a class="bt" href="https://wa.me/573178045295?text=Hola%20WuN%2C%20quiero%20ver%20WuN%20Salud%20con%20el%20nombre%20de%20mi%20cl%C3%ADnica">Quiero verla</a></section>
+</main>
+<footer><a class="wun" href="../">WuN<i>.</i></a><p>Bucaramanga, Colombia. WhatsApp 317 804 5295.</p><small>Clínica Arrebol, sus pacientes y sus datos son inventados. Fotos libres de Pixabay. Esta página informa, no es asesoría legal.</small></footer>
+<script>
+{
+const $=(s,e=document)=>[...e.querySelectorAll(s)]
+const prep={Sangre:'Ven en ayunas de 8 horas. Puedes tomar agua.','Ecografía':'Toma 4 vasos de agua una hora antes y no vayas al baño.','Rayos X':'Ven con ropa cómoda y sin joyas. Avísanos si puedes estar en embarazo.'}
+const ok=$('.lista')[0]
+$('.op').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));ok.hidden=true}))
+$('.ok')[0].addEventListener('click',()=>{const v=k=>$(`[data-k=${k}] [aria-pressed=true]`)[0].textContent;ok.textContent='';const b=document.createElement('b');b.textContent=`${v('ex')}, ${v('di').toLowerCase()} a las ${v('ho')}`;ok.append(b,prep[v('ex')]+' (Ejemplo)');ok.hidden=false;ok.scrollIntoView({block:'nearest',behavior:'smooth'})})
+const ps=$('#pasos li'),sc=$('.scr'),dia=document.getElementById('dia'),hora=document.getElementById('hora');let act=0
+addEventListener('scroll',()=>{let m=0,d=1e9;const c=innerWidth<900?innerHeight*.7:innerHeight*.5;ps.forEach((p,i)=>{const r=p.getBoundingClientRect(),y=innerWidth<900?r.bottom-innerHeight*.18:(r.top+r.bottom)/2,k=Math.abs(y-c);if(k<d){d=k;m=i}});if(m!==act){act=m;sc.forEach((s,i)=>s.classList.toggle('ve',i===m));dia.style.setProperty('--bg',ps[m].dataset.bg);hora.textContent=ps[m].dataset.h}},{passive:true})
+const tb=$('.tabs button'),rp=$('.rp');tb.forEach((t,i)=>{t.addEventListener('click',()=>{tb.forEach((x,j)=>x.setAttribute('aria-selected',i===j));rp.forEach((r,j)=>r.hidden=i!==j)});t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){const n=tb[(i+k+tb.length)%tb.length];n.focus();n.click()}})})
+new IntersectionObserver((e,o)=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('ve');o.disconnect()}})).observe($('.m1')[0])
+}
+</script>
+</body>
+</html>

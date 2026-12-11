@@ -1,0 +1,222 @@
+{
+"lavadero": [
+"washing car",
+"car wash foam",
+"car headlight luxury"
+],
+"taller": [
+"car workshop mechanic",
+"motorcycle workshop",
+"engine mechanic"
+],
+"barberia": [
+"barbershop",
+"barber haircut",
+"barber razor"
+],
+"peluqueria": [
+"hair salon",
+"hairdresser woman",
+"hair coloring"
+],
+"unas": [
+"nail polish manicure",
+"spa massage woman",
+"spa candle"
+],
+"restaurante": [
+"restaurant table",
+"chef cooking",
+"steak grilled"
+],
+"rapidas": [
+"burger",
+"hamburger fries",
+"french fries"
+],
+"sushi": [
+"sushi",
+"sushi chef",
+"sushi salmon"
+],
+"pizzeria": [
+"pizza oven",
+"pizza",
+"pizza cheese"
+],
+"cafeteria": [
+"coffee shop",
+"barista",
+"latte art coffee"
+],
+"heladeria": [
+"ice cream",
+"ice cream cone",
+"ice cream sundae"
+],
+"panaderia": [
+"bakery bread",
+"baker dough",
+"croissant"
+],
+"pasteleria": [
+"cake dessert",
+"chocolate cake",
+"macarons"
+],
+"bar": [
+"cocktail bar",
+"bartender",
+"cocktail drink"
+],
+"ropa": [
+"clothing store",
+"fashion woman jacket",
+"clothes rack"
+],
+"calzado": [
+"sneakers white",
+"sneaker nike",
+"shoes feet"
+],
+"joyeria": [
+"gold jewelry rings",
+"necklace jewelry",
+"diamond ring"
+],
+"perfumeria": [
+"perfume bottle",
+"perfume roses",
+"cosmetics"
+],
+"floristeria": [
+"flower shop store",
+"bouquet florist",
+"peony bouquet"
+],
+"variedades": [
+"gift box",
+"gifts ribbon",
+"teddy bear toys"
+],
+"estampados": [
+"t-shirt print",
+"t-shirt model",
+"t-shirt colorful"
+],
+"tienda_barrio": [
+"supermarket shelves",
+"grocery shopping",
+"groceries bag"
+],
+"fruver": [
+"fruit market",
+"vegetables basket",
+"citrus fruits"
+],
+"drogueria": [
+"pharmacy",
+"pharmacist woman",
+"pills medicine"
+],
+"ferreteria": [
+"tools workshop",
+"carpenter drill",
+"toolbox"
+],
+"papeleria": [
+"stationery",
+"colored pencils",
+"notebook pencils desk"
+],
+"licorera": [
+"whiskey bottle",
+"wine pouring",
+"whiskey glass"
+],
+"carniceria": [
+"butcher meat",
+"raw steak",
+"meat board"
+],
+"mascotas": [
+"happy dog",
+"golden retriever",
+"cat portrait"
+],
+"veterinaria": [
+"veterinarian dog",
+"kitten cute",
+"puppy"
+],
+"celulares": [
+"smartphone",
+"smartphone hand",
+"headphones"
+],
+"consultorio": [
+"doctor consultation",
+"doctor smiling",
+"stethoscope"
+],
+"odontologia": [
+"dentist",
+"woman smile portrait",
+"dental clinic"
+],
+"lavanderia": [
+"laundry machine",
+"towels",
+"folded clothes"
+],
+"parqueadero": [
+"parking garage",
+"car parking",
+"car key"
+],
+"canchas": [
+"soccer ball grass",
+"padel racket",
+"football soccer player"
+],
+"billar": [
+"billiards",
+"billiard player",
+"billiard balls"
+],
+"hospedaje": [
+"hotel room",
+"hotel pool",
+"hotel bed"
+],
+"eventos": [
+"wedding reception",
+"wedding table decoration",
+"wedding couple dance"
+],
+"gimnasio": [
+"gym fitness",
+"barbell weightlifting",
+"woman fitness training"
+],
+"inmobiliaria": [
+"villa house",
+"living room interior",
+"modern kitchen"
+],
+"general": [
+"shop owner",
+"entrepreneur woman laptop",
+"craftsman working"
+],
+"clinica": [
+"hospital corridor",
+"nurse smiling",
+"laboratory blood test"
+],
+"imagen": [
+"mri scan",
+"ultrasound doctor",
+"x-ray doctor"
+]
+}
