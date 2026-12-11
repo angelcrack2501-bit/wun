@@ -25,7 +25,7 @@ h1,h2,h3{font-family:Archivo;font-weight:900;font-stretch:112%;letter-spacing:-.
 header{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px var(--x);background:#f4f1eaee;backdrop-filter:blur(12px)}
 nav{display:flex;align-items:center;gap:clamp(14px,2vw,30px)}nav a:not(.bt){text-decoration:none;font-weight:600}nav a:not(.bt):hover{color:#0f7a36}
 .bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:99px;background:var(--tinta);color:#fff;font-weight:700;text-decoration:none;transition:.2s}.bt:hover{background:var(--verde);transform:translateY(-2px)}
-@media(max-width:860px){nav a:not(.bt){display:none}}
+@media(max-width:860px){header{flex-wrap:wrap}header nav{width:100%;overflow-x:auto;gap:8px!important;padding-bottom:4px}header nav a:not(.bt){flex:none;white-space:nowrap;background:#fff;border-radius:99px;padding:10px 16px}header nav .bt{display:none}}
 section{padding:clamp(64px,9vw,140px) var(--x)}h2{font-size:clamp(38px,5.6vw,92px);max-width:13em}.in{font-size:clamp(20px,1.7vw,26px);max-width:33em;margin-top:20px}
 
 /* inicio que se transforma */
@@ -59,21 +59,20 @@ footer{padding:44px var(--x);display:grid;gap:10px}footer small{font-size:16px}f
 </style>
 </head>
 <body>
-<header><a class="wun" href="./">WuN<i>.</i></a><nav aria-label="Principal"><a href="#hacemos">Qué hacemos</a><a href="./estudio/">Estudio</a><a href="#videos">Videos</a><a href="./salud/">Clínicas</a><a class="bt" href="https://wa.me/573178045295?text=Hola%20WuN%2C%20quiero%20un%20diagn%C3%B3stico%20gratis">Escríbenos</a></nav></header>
+<header><a class="wun" href="./">WuN<i>.</i></a><nav aria-label="Principal"><a href="./estudio/">Marca y publicidad</a><a href="./negocios/">POS</a><a href="./salud/">Clínicas</a><a href="./gobierno/">Alcaldías</a><a class="bt" href="https://wa.me/573178045295?text=Hola%20WuN%2C%20quiero%20un%20diagn%C3%B3stico%20gratis">Escríbenos</a></nav></header>
 <main>
 <section class="ini" id="ini">
   <div class="z"><h1>Lo que necesita <span id="pal"><b>tu lavadero.</b></span></h1><p class="sub">Tu marca, tu página, tus videos y el sistema que maneja todo.</p>
-    <form class="busca" id="busca" role="search"><input id="q" aria-label="¿Qué negocio tienes?" placeholder="¿Qué negocio tienes?" autocomplete="off" enterkeyhint="search"><button>Verlo terminado</button></form></div>
+    <form class="busca" id="busca" role="search"><input id="q" aria-label="Nombre de tu negocio" placeholder="Escribe el nombre de tu negocio" maxlength="24" autocomplete="off" enterkeyhint="go"><button>Darle vida</button></form></div>
   <div class="z pie-i"><button class="pausa" id="pausa" aria-pressed="false">Pausar</button><span class="mlogo" id="mlogo" aria-hidden="true"></span></div>
 </section>
 
-<section id="hacemos"><h2>Todo en un solo lugar</h2><p class="in">Cinco servicios que se conectan. Empiezas por uno y sumas cuando quieras.</p>
+<section id="hacemos"><h2>Cuatro caminos</h2><p class="in">Escoge el tuyo. Se pueden unir cuando quieras.</p>
   <div class="lin">
-    <a href="./estudio/"><img src="./estudio/fotos/hd/cafeteria-1.jpg" alt="" loading="lazy"><div><h3>Marca y página web</h3><p>Logo, colores, página y anuncios que combinan. Míralos con tu propio negocio.</p></div></a>
-    <a href="./negocios/#negocios"><img src="./estudio/fotos/hd/ropa-1.jpg" alt="" loading="lazy"><div><h3>Sistema para vender</h3><p>Caja, inventario, fiados, mesas y domicilios. Sabes cuánto ganas cada día.</p></div></a>
-    <a href="./negocios/#impulsador"><img src="./estudio/fotos/hd/rapidas-2.jpg" alt="" loading="lazy"><div><h3>Videos y redes</h3><p>Grabamos, editamos, publicamos y te mostramos qué funcionó.</p></div></a>
-    <a href="./salud/"><img src="./estudio/fotos/hd/clinica-2.jpg" alt="" loading="lazy"><div><h3>Clínicas y laboratorios</h3><p>Citas por WhatsApp, turnos, muestras y resultados protegidos.</p></div></a>
-    <a href="./gobierno/"><img src="./estudio/fotos/hd/papeleria-1.jpg" alt="" loading="lazy"><div><h3>Alcaldías y entidades</h3><p>Trámites en línea para que la gente no haga fila.</p></div></a>
+    <a href="./estudio/"><img src="./estudio/fotos/hd/ropa-1.jpg" alt="" loading="lazy"><div><h3>Marca y publicidad</h3><p>De un nombre a una marca: logo, página web, videos, redes y asesoría. Pruébalo con tu propio nombre.</p></div></a>
+    <a href="./negocios/#negocios"><img src="./estudio/fotos/hd/cafeteria-1.jpg" alt="" loading="lazy"><div><h3>POS</h3><p>Caja, inventario, fiados, mesas y domicilios. Sabes cuánto vendiste cada día.</p></div></a>
+    <a href="./salud/"><img src="./estudio/fotos/hd/clinica-2.jpg" alt="" loading="lazy"><div><h3>Clínicas</h3><p>Citas por WhatsApp, turnos, muestras y resultados protegidos.</p></div></a>
+    <a href="./gobierno/"><img src="./estudio/fotos/hd/papeleria-1.jpg" alt="" loading="lazy"><div><h3>Alcaldías</h3><p>Trámites en línea para que la gente no haga fila.</p></div></a>
   </div>
 </section>
 
@@ -97,7 +96,7 @@ footer{padding:44px var(--x);display:grid;gap:10px}footer small{font-size:16px}f
 
 <section class="fin" id="contacto"><h2>¿Empezamos?</h2><p class="in">Cuéntanos qué te quita tiempo. El diagnóstico es gratis.</p><div class="da"><a class="bt" href="https://wa.me/573178045295?text=Hola%20WuN%2C%20quiero%20un%20diagn%C3%B3stico%20gratis">WhatsApp 317 804 5295</a><a class="bt" href="mailto:hola.somoswun@gmail.com">Enviar correo</a></div></section>
 </main>
-<footer><a class="wun" href="./">WuN<i>.</i></a><p>Bucaramanga, Santander, Colombia</p><p class="e"><a href="./negocios/">Negocios</a><a href="./estudio/">Estudio</a><a href="./salud/">Salud</a><a href="./gobierno/">Gobierno</a><a href="./entrar/">Entrar</a><a href="./legal/terminos.html">Términos</a><a href="./legal/datos.html">Datos personales</a></p><small>Las marcas que aparecen son ejemplos inventados. Fotos de Pixabay. Algunos videos usan personajes hechos con inteligencia artificial.</small></footer>
+<footer><a class="wun" href="./">WuN<i>.</i></a><p>Bucaramanga, Santander, Colombia</p><p class="e"><a href="./estudio/">Marca y publicidad</a><a href="./negocios/">POS</a><a href="./salud/">Clínicas</a><a href="./gobierno/">Alcaldías</a><a href="./entrar/">Entrar</a><a href="./legal/terminos.html">Términos</a><a href="./legal/datos.html">Datos personales</a></p><small>Las marcas que aparecen son ejemplos inventados. Fotos de Pixabay. Algunos videos usan personajes hechos con inteligencia artificial.</small></footer>
 <script>
 {
 const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -119,7 +118,7 @@ const pon=()=>{i=(i+1)%M.length;const[id,txt,marca,f,a,sv]=M[i];const d=document
 const gira=()=>{t=setInterval(()=>{if(!document.hidden&&scrollY<innerHeight)pon()},4200)}
 pon();if(!quieto)gira()
 const pa=document.getElementById('pausa');if(quieto)pa.hidden=true;pa.addEventListener('click',()=>{par=!par;pa.textContent=par?'Seguir':'Pausar';pa.setAttribute('aria-pressed',par);par?clearInterval(t):gira()})
-document.getElementById('busca').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('q').value.trim();location.href='./estudio/'+(q?'?q='+encodeURIComponent(q):'')})
+document.getElementById('busca').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('q').value.trim();location.href='./estudio/'+(q?'?nombre='+encodeURIComponent(q):'')})
 const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;if(!quieto)v.play().catch(()=>{})}else{v.pause();v.muted=true}}),{threshold:.35})
 document.querySelectorAll('.reels figure').forEach(f=>{const v=f.querySelector('video');vo.observe(v);f.querySelector('button').addEventListener('click',()=>{if(v.paused){v.muted=false;v.play()}else if(v.muted){document.querySelectorAll('.reels video').forEach(o=>o.muted=true);v.muted=false;v.currentTime=0}else v.muted=true})})
 const c=document.getElementById('comp');c.querySelector('input').addEventListener('input',e=>c.style.setProperty('--c',e.target.value+'%'))

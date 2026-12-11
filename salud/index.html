@@ -24,7 +24,7 @@ header{position:sticky;top:0;z-index:30;display:flex;justify-content:space-betwe
 .wun{font:900 28px Archivo;font-stretch:120%;text-decoration:none;letter-spacing:-.03em}.wun i{color:var(--verde);font-style:normal}
 header nav{display:flex;gap:clamp(14px,2vw,28px);align-items:center}header nav a:not(.bt){text-decoration:none;font-weight:600}
 .bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--azul);color:#fff;font-weight:700;text-decoration:none;transition:.2s}.bt:hover{background:var(--verde);transform:translateY(-2px)}
-@media(max-width:700px){header nav a:not(.bt){display:none!important}}
+@media(max-width:760px){header{flex-wrap:wrap}header nav{width:100%;overflow-x:auto;gap:8px;padding-bottom:4px}header nav a:not(.bt){flex:none;white-space:nowrap;background:#fff;border-radius:99px;padding:10px 16px}header nav .bt{display:none}.tuya button{padding:0 18px}}.tuya{margin-bottom:26px}
 section{padding:clamp(60px,8vw,128px) var(--x)}h2{font-size:clamp(36px,5vw,78px);max-width:15em}.in{font-size:clamp(20px,1.6vw,25px);max-width:36em;margin-top:18px}
 
 /* inicio: amanecer */
@@ -62,6 +62,7 @@ section{padding:clamp(60px,8vw,128px) var(--x)}h2{font-size:clamp(36px,5vw,78px)
 .pc{background:var(--cielo);border-radius:24px;padding:24px;display:grid;gap:12px;font-size:18px;box-shadow:0 24px 60px #12355b22;animation:ent .5s}@keyframes ent{from{opacity:0;transform:translateY(20px)}}.pc .h{display:flex;justify-content:space-between;align-items:center;color:var(--azul);gap:12px}.pc .h .lg{font-size:20px}.pc .r{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:#fff;border-radius:14px;padding:14px 18px}.pc .r em{font-style:normal;padding:4px 14px;border-radius:99px;background:#dff3e5;font-weight:600;font-size:16px}.pc .r em.n{background:var(--rosa)}.pc .ks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.pc .ks div{background:#fff;border-radius:14px;padding:16px;line-height:1.2}.pc .ks b{display:block;font:900 clamp(28px,3vw,46px)/1.1 Archivo;color:var(--azul)}
 @media(max-width:900px){.rp{grid-template-columns:1fr}}@media(max-width:520px){.pc{padding:16px}.pc .r{grid-template-columns:1fr auto}.pc .r>:first-child{display:none}.pc .ks div{padding:12px;font-size:16px}}
 
+.tuya{margin-top:26px;display:grid;gap:8px;font-weight:700;max-width:620px}.tuya div{display:flex;background:#fff;border-radius:99px;padding:7px}.tuya input{flex:1;min-width:0;border:0;background:none;outline:0;font:inherit;font-size:22px;color:#12355b;padding:0 22px}.tuya div:focus-within{box-shadow:0 0 0 5px #fff9}.tuya button{min-height:56px;padding:0 26px;border-radius:99px;background:#12355b;color:#fff;font-weight:800}
 /* módulos */
 .mod{background:var(--azul);color:#fff}.mod details{border-top:2px solid #ffffff33}.mod summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:24px 0;cursor:pointer;list-style:none;font:800 clamp(26px,3vw,46px)/1.1 Archivo;font-stretch:106%;letter-spacing:-.02em}.mod summary::-webkit-details-marker{display:none}.mod summary::after{content:'+';font-size:1.2em;color:var(--arre);transition:transform .3s}.mod [open] summary::after{transform:rotate(45deg)}.mod .mg{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 56px;padding:0 0 36px}.mod .mg b{display:block;font-size:22px;color:var(--rosa)}@media(max-width:760px){.mod .mg{grid-template-columns:1fr}}
 
@@ -75,12 +76,13 @@ footer{background:var(--noche);color:#fff;padding:44px var(--x);display:grid;gap
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lg" viewBox="0 0 100 100"><path d="M8 72a42 42 0 0 1 84 0" pathLength="1"/><path class="s" d="M27 72a23 23 0 0 1 46 0" pathLength="1"/><path d="M4 89H96" pathLength="1"/></symbol></svg>
-<header><a class="wun" href="../">WuN<i>.</i></a><nav><a href="../">Inicio</a><a href="../estudio/">Estudio</a><a class="bt" href="https://wa.me/573178045295?text=Hola%20WuN%2C%20quiero%20ver%20WuN%20Salud%20para%20mi%20cl%C3%ADnica">Escríbenos</a></nav></header>
+<header><a class="wun" href="../">WuN<i>.</i></a><nav><a href="../estudio/">Marca y publicidad</a><a href="../negocios/">POS</a><a href="../salud/">Clínicas</a><a href="../gobierno/">Alcaldías</a><a class="bt" href="https://wa.me/573178045295?text=Hola%20WuN%2C%20quiero%20ver%20WuN%20Salud%20para%20mi%20cl%C3%ADnica">Escríbenos</a></nav></header>
 <main>
 <section class="sol">
   <svg class="arcos" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="25"/><circle cx="50" cy="50" r="33"/><circle cx="50" cy="50" r="42"/></svg>
   <h1>Una clínica sin filas.</h1>
   <p>Inventamos la Clínica Arrebol para mostrarte todo funcionando: su marca, su página y el sistema que la maneja.</p>
+  <form class="tuya" id="tuya"><label for="cli">Ponle el nombre de tu clínica</label><div><input id="cli" maxlength="18" autocomplete="off" placeholder="Arrebol"><button>Verla mía</button></div></form>
   <div class="fila"><a class="bt" href="#dia">Ver un día en la clínica</a><a class="bt c" href="#cumple">Ver cómo cumple la ley</a></div>
 </section>
 
@@ -167,6 +169,9 @@ $('.ok')[0].addEventListener('click',()=>{const v=k=>$(`[data-k=${k}] [aria-pres
 const ps=$('#pasos li'),sc=$('.scr'),dia=document.getElementById('dia'),hora=document.getElementById('hora');let act=0
 addEventListener('scroll',()=>{let m=0,d=1e9;const c=innerWidth<900?innerHeight*.7:innerHeight*.5;ps.forEach((p,i)=>{const r=p.getBoundingClientRect(),y=innerWidth<900?r.bottom-innerHeight*.18:(r.top+r.bottom)/2,k=Math.abs(y-c);if(k<d){d=k;m=i}});if(m!==act){act=m;sc.forEach((s,i)=>s.classList.toggle('ve',i===m));dia.style.setProperty('--bg',ps[m].dataset.bg);hora.textContent=ps[m].dataset.h}},{passive:true})
 const tb=$('.tabs button'),rp=$('.rp');tb.forEach((t,i)=>{t.addEventListener('click',()=>{tb.forEach((x,j)=>x.setAttribute('aria-selected',i===j));rp.forEach((r,j)=>r.hidden=i!==j)});t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){const n=tb[(i+k+tb.length)%tb.length];n.focus();n.click()}})})
+// la demostración toma el nombre de tu clínica
+const textos=[];{const w=document.createTreeWalker(document.querySelector('main'),NodeFilter.SHOW_TEXT);while(w.nextNode())if(/arrebol/i.test(w.currentNode.data)&&!w.currentNode.data.includes('color del cielo')&&!w.currentNode.data.includes('Inventamos'))textos.push([w.currentNode,w.currentNode.data])}
+document.getElementById('tuya').addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('cli').value.trim()||'Arrebol';textos.forEach(([n,o])=>n.data=o.replace(/ARREBOL/g,v.toUpperCase()).replace(/Arrebol/g,v));const pa=[...document.querySelectorAll('main p')].find(x=>x.dataset.o||x.textContent.includes('color del cielo'));if(pa){pa.dataset.o=1;pa.textContent='Este sol y estos colores son un ejemplo. Los de tu clínica los diseñamos contigo.'}document.querySelector('.marca').scrollIntoView({behavior:'smooth'})})
 new IntersectionObserver((e,o)=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('ve');o.disconnect()}})).observe($('.m1')[0])
 }
 </script>
